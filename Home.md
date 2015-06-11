@@ -1,1 +1,1 @@
-Welcome to the privatlakarportal wiki!
+Välj avsnitt i menyn ->
