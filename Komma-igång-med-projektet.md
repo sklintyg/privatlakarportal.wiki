@@ -14,8 +14,12 @@ Privatläkarportalen använder Gradle som byggsystem.
 * Leta upp build.gradle och fortsätt.
 * Peka ut Gradles rotmapp som Gradle Home.
 
+## Bygga projekt
+* Kör gradle build i projektmappen.
+
 ## Konfigurera Jetty run configuration
 * Ladda ner Jetty 9.2.9 (senaste kanske funkar). http://www.eclipse.org/jetty/downloads.php
+* ändra port i start.ini till 9090
 * Skapa en ny run configuration för Jetty.
 * Skapa en application server med Jetty Home som rotmappen du laddade ner.
 * Se till att jmx.mod är kryssat. Använd den skapade servern.
