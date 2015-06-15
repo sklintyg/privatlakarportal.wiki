@@ -20,3 +20,6 @@ Med angular-fullstack kan man generera vyer och controllers med mera så att de 
 
 yo angular-fullstrack:route <routeNamn>
 https://github.com/DaftMonk/generator-angular-fullstack#route
+
+## Starta utvecklingsserver
+Kör grunt-servern för livereload (9091). Starta serve-task i grunt-fönstret i IDEA eller grunt serve på cmd.
