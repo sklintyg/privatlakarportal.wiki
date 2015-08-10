@@ -22,10 +22,15 @@ Privatläkarportalen använder Gradle som byggsystem.
 * ändra port i start.ini till 9090
 * Skapa en ny run configuration för Jetty.
 * Skapa en application server med Jetty Home som rotmappen du laddade ner.
-* VM options
-`-Dspring.profiles.active=dev`
-`-Dprivatlakarportal.config.file=<projectpath>/web/src/main/resources/dev.properties`
-`-XX:MaxPermSize=256M`
+* Lägg till följande parametrar under **VM options** (ersätt `<privatlakarportal-path>` med din lokala sökväg till privatlakarportal-projektet)
+```
+-Dspring.profiles.active=dev
+-Dprivatlakarportal.config.file=<privatlakarportal-path>/web/src/main/resources/dev.properties
+-Xms256m
+-Xmx1024m
+-XX:PermSize=256m
+-XX:MaxPermSize=256m
+```
 * Se till att jmx.mod är kryssat. Använd den skapade servern.
 * Fliken: Deployment. Checka i context-root och välj gradle-waren (exploded)
 * Starta konfigurationen!
