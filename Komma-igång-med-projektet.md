@@ -19,7 +19,7 @@ Privatläkarportalen använder Gradle som byggsystem.
 
 ## Konfigurera Jetty run configuration
 * Ladda ner Jetty 9.2.9 (senaste kanske funkar). http://www.eclipse.org/jetty/downloads.php
-* ändra port i start.ini till 9090
+* ändra port i start.ini till 8090
 * Skapa en ny run configuration för Jetty.
 * Skapa en application server med Jetty Home som rotmappen du laddade ner.
 * Lägg till följande parametrar under **VM options** (ersätt `<privatlakarportal-path>` med din lokala sökväg till privatlakarportal-projektet)
