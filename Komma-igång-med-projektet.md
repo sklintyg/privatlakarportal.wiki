@@ -26,6 +26,9 @@ Privatläkarportalen använder Gradle som byggsystem.
 ```
 -Dspring.profiles.active=dev
 -Dprivatlakarportal.config.file=<privatlakarportal-path>/web/src/main/resources/dev.properties
+-Dprivatlakarportal.config.file=<privatlakarportal-path>/web/src/main/resources/dev-credentials.properties
+-Dprivatlakarportal.config.file=<privatlakarportal-path>/web/src/main/resources/dev.mailresource.properties
+
 -Xms256m
 -Xmx1024m
 -XX:PermSize=256m
