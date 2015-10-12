@@ -15,9 +15,9 @@ Följande testbarhetsapier hanteras av HSA stubben när profilen testability-api
 
 |URL|Metod|Beskrivning|
 |---|---|---|
-|/hosp/add|POST|Lägger till hospuppgifter|
-|/hosp/remove/{id}|DELETE|Tar bort hospuppfiter för personnummeret som anges som id|
-|/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
+|/api/test/hosp/add|POST|Lägger till hospuppgifter|
+|/api/test/hosp/remove/{id}|DELETE|Tar bort hospuppfiter för personnummeret som anges som id|
+|/api/test/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
 
 Hospuppgifterna har detta format:
 ```
