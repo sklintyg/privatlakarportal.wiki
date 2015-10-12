@@ -19,7 +19,7 @@ Följande testbarhetsapier hanteras av HSA-stubben när profilen testability-api
 |/api/test/hosp/remove/{id}|DELETE|Tar bort hospuppfiter för personnumret som anges som id|
 |/api/test/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
 
-Hospuppgifterna har detta format:
+Hospuppgifterna som kan skickas in till hosp/add har detta format:
 ```
 {
     "personalIdentityNumber": "191212121212",
