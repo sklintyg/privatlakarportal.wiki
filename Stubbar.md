@@ -9,7 +9,7 @@ Privatläkarportalen innehåller en rad stubbar som simulerar externa tjänster 
 ##HSA
 Privatläkarportalen använder getHospPerson, getHospLastUpdate och handleCertifier i HSA. Dessa implementeras i stubben. 
 
-Följande testbarhetsapier hanteras av HSA stubben när profilen testability-api är aktiverad.
+Följande testbarhetsapier hanteras av HSA-stubben när profilen testability-api är aktiverad.
 
 
 
