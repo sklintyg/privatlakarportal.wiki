@@ -20,6 +20,7 @@ Följande testbarhetsapier hanteras av HSA stubben när profilen testability-api
 |/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
 
 Hospuppgifterna har detta format:
+``
     {
         "personalIdentityNumber": "191212121212",
         "personalPrescriptionCode": "1234567",
