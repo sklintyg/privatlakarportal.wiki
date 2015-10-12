@@ -1,6 +1,6 @@
 Privatläkarportalen innehåller en rad stubbar som simulerar externa tjänster som Privatläkarportalen nyttjar. Följande stubbar finns:
 
-|Stubbe|Aktiveras med|
+|Stubbe|Aktiveras med profil|
 |---|---|---|
 |HSA|hsa-stub|
 |Personuppgiftstjänsten|pu-stub|
@@ -16,7 +16,7 @@ Följande testbarhetsapier hanteras av HSA stubben när profilen testability-api
 |URL|Metod|Beskrivning|
 |---|---|---|
 |/api/test/hosp/add|POST|Lägger till hospuppgifter|
-|/api/test/hosp/remove/{id}|DELETE|Tar bort hospuppfiter för personnummeret som anges som id|
+|/api/test/hosp/remove/{id}|DELETE|Tar bort hospuppfiter för personnumret som anges som id|
 |/api/test/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
 
 Hospuppgifterna har detta format:
@@ -36,7 +36,7 @@ Hospuppgifterna har detta format:
 ##Personuppgiftstjänsten
 Privatläkarportalen använder lookupResidentForFullProfile
 
-Här kan man se vilka person som finns inlagda i stubben. [https://github.com/sklintyg/privatlakarportal/tree/develop/integration/pu-integration/src/main/resources/bootstrap-personer](https://github.com/sklintyg/privatlakarportal/tree/develop/integration/pu-integration/src/main/resources/bootstrap-personer)
+Här kan man se vilka personer som finns inlagda i stubben. [https://github.com/sklintyg/privatlakarportal/tree/develop/integration/pu-integration/src/main/resources/bootstrap-personer](https://github.com/sklintyg/privatlakarportal/tree/develop/integration/pu-integration/src/main/resources/bootstrap-personer)
 
 ##Webcert
 GetPrivatePractitionerTerms används för att hämta Webcerts användarvillkor med text,version och datum. Dessa är enbart läsbara, det går inte att godkänna Webcerts avtal i privatläkarportalen.
