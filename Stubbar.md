@@ -20,17 +20,17 @@ Följande testbarhetsapier hanteras av HSA stubben när profilen testability-api
 |/hosp/update|POST|Kör hospuppdateringsrutinen direkt, denna körs annars normalt var 6e timme|
 
 Hospuppgifterna har detta format:
-`{`
-    `"personalIdentityNumber": "191212121212",`
-    `"personalPrescriptionCode": "1234567",`
-    `"educationCodes":["educationCode1","educationCode2"],`
-    `"restrictions":["restriction1","restriction2"],`
-    `"restrictionCodes":["restrictionCode1","restrictionCode2"],`
-    `"specialityCodes":["32","74"],`
-    `"specialityNames":["Klinisk fysiologi","Nukleärmedicin"],`
-    `"titleCodes":["LK"],`
-    `"hsaTitles":["Läkare"]`
-`}`
+`{
+    "personalIdentityNumber": "191212121212",
+    "personalPrescriptionCode": "1234567",
+    "educationCodes":["educationCode1","educationCode2"],
+    "restrictions":["restriction1","restriction2"],
+    "restrictionCodes":["restrictionCode1","restrictionCode2"],
+    "specialityCodes":["32","74"],
+    "specialityNames":["Klinisk fysiologi","Nukleärmedicin"],
+    "titleCodes":["LK"],
+    "hsaTitles":["Läkare"]
+}'
 
 ##Personuppgiftstjänsten
 Privatläkarportalen använder lookupResidentForFullProfile
