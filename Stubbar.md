@@ -5,6 +5,7 @@ Privatläkarportalen innehåller en rad stubbar som simulerar externa tjänster 
 |HSA|hsa-stub|
 |Personuppgiftstjänsten|pu-stub|
 |Webcert|wc-stub|
+|Mail-service|mail-stub|
 
 ##HSA
 Privatläkarportalen använder getHospPerson, getHospLastUpdate och handleCertifier i HSA. Dessa implementeras i stubben. 
